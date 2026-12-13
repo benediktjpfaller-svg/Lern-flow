@@ -1,2 +1,2 @@
 # Lern-flow
-Eine App die dir bei dem Schultag ein unterstützender Freund bleibt der dich hilft und dich  Gut auf deinen Nöchsten Test vorbereitet 
+Eine App die dir bei dem Schultag ein unterstützender Freund ist und der dir hilft um dich  Gut auf deinen Nächsten Test vorzubereiten 
